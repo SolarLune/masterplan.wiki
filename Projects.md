@@ -1,0 +1,1 @@
+A Project in MasterPlan is your entry point into planning your project. At the top-left is the Main Menu; from here, you can create new projects, save and load projects, change project or program settings.
