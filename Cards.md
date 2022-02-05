@@ -4,7 +4,7 @@ Cards are the lifeblood of MasterPlan. They carry information, and represent gen
 
 Cards can be moved freely around the project by left clicking on them and dragging.
 
-# Editing Cards
+# Creating and Editing Cards
 
 To create a Card in MasterPlan, you can do so by clicking on the card type from the Create menu (which is able to be closed and opened at will from the View menu at the top-left corner of the screen). You can also press the key shortcut to create a Card of the desired type.
 
