@@ -8,7 +8,9 @@ Cards can be moved freely around the project by left clicking on them and draggi
 
 To create a Card in MasterPlan, you can do so by clicking on the card type from the Create menu (which is able to be closed and opened at will from the View menu at the top-left corner of the screen). You can also press the key shortcut to create a Card of the desired type.
 
-To edit the properties on cards in MasterPlan, you simply click or double-click directly on the elements of the Card that you'd like to edit. Double-clicking on editable text will allow you to edit it, while clicking on buttons will allow you to press them or activate options. Some buttons appear around Cards and are only visible when selecting them - the options to edit a Map fall into this category.
+To edit the properties on cards in MasterPlan, you simply click or double-click directly on the elements of the Card that you'd like to edit. Double-clicking on editable text will allow you to edit it, while clicking on buttons will allow you to press them or activate options. Some buttons appear around Cards and are only visible when selecting them - the Map Card's editing options fall into this category.
+
+A Card's type can be edited after creation by using the (View > Edit > Set Type) menu. From here, you can select the type for any selected Cards to be changed into. You can also recolor Cards by using the (View > Edit > Set Color) menu.
 
 # Stacks
 
@@ -38,21 +40,21 @@ Numbered Cards represent repetitive tasks. For example, you might need to comple
 
 ### Note
 
-Notes represent a block of information, and simply holds text for you to comfortably enter. Like the Checkbox, as you write on the Note, it will expand vertically automatically.
+Notes represent a block of information, and simply hold text for you to comfortably enter. Like the Checkbox, as you write on the Note, it will expand vertically automatically.
 
 ### Sound
 
-A Sound Card represents a sound file from your computer. If you drag and drop a sound file onto the MasterPlan window, it will become a Sound card in your project. You can edit the path to the Sound file by clicking on the Edit Path button; after this, you can paste in the path to a file on your computer, or even a URL - if you give it a URL, MasterPlan will automatically download the sound file for playback. The file will be stored in the temporary directory of your computer, in this case. If you've copied the URL or path to a sound file, you can easily make a Card out of it by using the Paste Content shortcut (which is, by default, Ctrl+Shift+V).
+A Sound Card represents a sound file from your computer. If you drag and drop a sound file onto the MasterPlan window, it will become a Sound card in your project. You can edit the path to the Sound file by clicking on the Edit Path button; after this, you can paste in the path to a file on your computer, or even a URL - if you give it a URL, MasterPlan will automatically download the sound file for playback. The file will be stored in the temporary directory of your computer, in this case. If you've copied the URL or path to a sound file, you can easily make a Card out of it by using the _External Paste_ shortcut (which is, by default, Ctrl+Shift+V).
 
 ### Image
 
 Image Cards allow you to place images within your project. The options to edit an Image appear at the top of the Image Card when it's selected - they are Load File, Edit Path, and Reset Size to 1:1, in that order.
 
-Similarly to Sounds, you can drag and drop images onto MasterPlan to create an image from their contents. Similarly to Sound Cards, you can give an Image Card a URL to an image online and MasterPlan will download it for display. You can also use Paste Content (Ctrl+Shift+V, by default) to paste the path or URL into an Image Card easily and quickly. 
+Similarly to Sounds, you can drag and drop images onto MasterPlan to create an image from their contents. Similarly to Sound Cards, you can give an Image Card a URL to an image online and MasterPlan will download it for display. You can also use _External Paste_ (Ctrl+Shift+V, by default) to paste the path or URL into an Image Card easily and quickly. 
 
-#### Copying Screenshots
+#### Pasting Screenshots
 
-Screenshots (or other image data) can be pasted directly from your clipboard into your project, as well - simply use the Paste Content shortcut (Ctrl+Shift+V) to paste the image in directly.
+Screenshots (or other image data) can be pasted directly from your clipboard into your project, as well - simply use the _External Paste_ shortcut (Ctrl+Shift+V) to paste the image in directly.
 
 ### Timer
 
@@ -72,4 +74,4 @@ Maps are always "below" other Cards, allowing you to place things on top of them
 
 ### Sub-Page
 
-A Sub-Page is a Card that represents a sub-page, where you can place more Cards (including other Sub-Pages). Sub-Pages can be moved around at will, and allow you to easily spread a project out across multiple pages, keeping you from cluttering a single "area" with content. A Sub-Page bears a screenshot of its contents - specifically, the area around the origin point.
+A Sub-Page is a Card that represents a sub-page, where you can place more Cards (including other Sub-Pages). Sub-Pages can be moved around at will, and allow you to easily spread a project out across multiple pages, keeping you from cluttering a single "area" with content. A Sub-Page bears a screenshot of its contents - specifically, the area around the origin point, and will populate once you've visited the sub-page once. If you copy and paste a Sub-Page, the resulting Card will be another "entry point" into the same Sub-page.
