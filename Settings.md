@@ -11,6 +11,8 @@ In general options, you have a few options, which will be listed in order below:
 * Focus on Elapsed Timers - When enabled, MasterPlan will focus on timers that elapse.
 * Notify on Elapsed Timers - When enabled and MasterPlan is not the active window, a computer notification will appear when any timers elapse.
 * Show About Dialog on Start - When enabled, MasterPlan will show the About dialog when you start up the program.
+* Borderless Window - When enabled, MasterPlan will remove the border around the window.
+* Custom Screenshot Path - When filled out, any screenshots will go to the specified directory. When empty, any screenshots will be saved to MasterPlan's directory.
 
 # Visual Options
 

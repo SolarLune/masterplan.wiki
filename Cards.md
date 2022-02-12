@@ -12,13 +12,19 @@ A Card's type can be edited after creation by using the (View > Edit > Set Type)
 
 # Stacks
 
-Stacks are a central feature of MasterPlan. By placing Cards in a vertical stack, that creates a vertical list. This list will be indicated by means of a number, indicating the place of the Card in the stack, as well as a line at the left-hand side indicating the list's vertical span.
+Stacks are a central feature of MasterPlan. By placing Cards in a vertical stack, that creates a vertical stack (which will be indicated by a vertical line at the left side of the stack). If any of the Cards are complete-able (either Checkbox or Numbered Cards), they will show a number at their top-left corner, indicating their placement.
 
-![Vertical list](images/MP_list.gif)
+![Vertical stack](images/MP_list.gif)
 
-If you indent a Card (move a Card to the right in relation to the Card above it), it will create a hierarchical list, such that the Cards below depend on the unindented Card above (assuming it is a Checkbox Card). This hierarchy will be shown by means of a number at the top-right corner of the parent Card, indicating how many of its children are complete out of the total.
+_Moving a Card into and out of a Stack_
+
+Cards that are not complete-able can also belong to the Stack, allowing you to use Cards as useful indicators for other, complete-able Cards in the Stack.
+
+If you indent a Card (move a Card to the right in relation to the Card above it), it will create a **hierarchical list**, such that the Card above (the parent) depends on the indented Card below (the child), assuming that the parent is a Checkbox Card. This hierarchy will be shown by means of a number at the top-right corner of the parent Card, indicating how many of its children are complete out of the total.
 
 ![Hierarchy](images/MP_hierarchy.gif)
+
+_Indenting Cards underneath the "Create a Game" card._
 
 # Linking
 
@@ -28,13 +34,15 @@ Cards can be linked by using the Link tool (Z, by default). Hold the Link key, t
 
 You can create bends in the link between Cards by clicking and dragging on the circular node in the center of the link between Cards. You can delete a previously-placed node by double-clicking on it. To move all of the Nodes in a link, simply move both Cards.
 
+When a Checkbox is linked to another complete-able Card (like a Checkbox or Numbered Card) in the above manner, it will change to show its dependency. In the above example, the "First" checkbox is dependent on the completion of its linked child, the "Second" checkbox. Because of this, the "First" Checkbox has a "multi-task" icon (the stacked squares) instead of the checkbox button, and has a numbered completion indicator (the 0/1 at the top-right corner).
+
 
 # Card Types
 
 ![The different Card types](images/cards.png)
 ## Checkbox
 
-Checkboxes are simple checkboxes (of course). They represent a simple change in boolean state - either a task is done, or it is not. When a Checkbox card is complete, the card will change color. As you write, the card will expand automatically.
+Checkboxes are simple checkboxes (of course). They represent a simple change in Boolean state - either a task is done, or it is not. When a Checkbox card is complete, the card will change color. As you write, the card will expand automatically.
 
 Any Checkbox Cards that are linked to other completable Cards will become parents of those Cards, as can be seen in the screenshot above for linking.
 
@@ -68,14 +76,56 @@ When in Countdown mode, you can set the maximum amount of time for the timer, an
 
 ### Trigger Modes
 
-Timers have trigger modes, indicating what the Timer should do when the Timer elapses. The first option is to toggle any connected Cards, the second is to set or enable the Card, while the last is to clear the Card.
+Timers have trigger modes, indicating what the Timer should do when the Timer elapses. The first option is to toggle any connected Cards, the second is to set or enable the Card, while the last is to clear the Card. 
 
+What effect the trigger mode has depends on the connected Card type:
+
+| Connected Card type | Trigger Mode: Set | Trigger Mode: Clear |
+| --------- | --------- | ------ | 
+| Checkbox  | Fill in check | Clear check |
+| Numbered  | Max out current value (i.e. set to 100/100) | Clear current value (i.e. set to 0/100) |
+| Note | Nothing | Nothing |
+| Sound | Start playback | Stop playback | 
+| Image | Nothing | Nothing |
+| Timer | Start timer | Stop timer |
+| Map | Nothing | Nothing |
+| Subpage | Nothing | Nothing |
+
+The Toggle trigger mode simply alternates between either of the Set or Clear behaviors above.
 ## Map
 
-A Map's main feature is to allow the user to generally block out outdoor or indoor spaces for games or other creative endeavors. When the Map is selected, a suite of tools will appear at the top of the Map - going in order, these are the Select tool (to select and move the Map), the Pencil tool (to draw individual cells), the Bucket (to fill in a space with color), the Line (to draw a line), the Palette (to select a color and pattern to draw with), and the Rotate Right and Rotate Left buttons (which rotate the map 90 degrees horizontally).
+![Map](images/mapScreenshot.png)
 
-Maps are always "below" other Cards, allowing you to place things on top of them. When editing the Map, its background will turn transparent and it will appear on top - this will allow you to draw on the map while being able to see any relevant images or text you've previously placed on the Map. Coincidentally, a square on the map is 32x32 pixels in size.
+_A map showing an area in the blockout stage_
+
+A Map's main feature is to allow the user to generally block out outdoor or indoor spaces for games or other creative endeavors. Maps are always "below" other Cards, allowing you to place other things (like notes or images) on top of them. Coincidentally, a square on the map is 32x32 pixels in size.
+
+When editing the Map, its background will turn transparent and it will appear on top of any elements previously lying on it. This will allow you to draw on the map while being able to see any relevant images or text you've previously placed on the Map. 
+
+![Map buttons](images/mapTools.png)
+
+_The map tools_
+
+When a Map is selected, a suite of tools will appear at its top - going in order from left-to-right, these are the Arrow, Pencil, Eraser, Bucket, Line, Palette, and Rotate Right and Rotate Left buttons.
+
+The Select tool is the default, and allows you to simply pick up and move the Map without editing it. If you are editing the map and click outside of it, the Map will stop editing and you will be able to pick it up and move it around like any other Card.
+
+The Pencil tool allows you to simply draw cells on the Map. Right clicking will allow you to erase cells, as well.
+
+The Eraser tool allows you to erase cells, much like right-clicking with the Pencil.
+
+The Bucket allows you to flood fill a given area with a color.
+
+The Line tool allows you to draw a line from a starting cell to a desired ending cell. Note that you can also draw a line by holding the quick line shortcut (left shift, by default) and clicking and dragging from one cell to another.
+
+The Palette button will open a menu from which you will be able to select from a variety of colors and patterns. By using different colors and patterns, you can indicate different zones and states on your map (impassible, transport, etc). At the bottom of the menu, you'll also have the option to shift your map entirely over in one of the cardinal directions. Cells shifted in this manner will wrap around the map canvas.
+
+Finally, the Rotate buttons allow you to rotate the Map 90 degrees around in either direction.
 
 ## Sub-Page
 
-A Sub-Page is a Card that represents a sub-page, where you can place more Cards (including other Sub-Pages). Sub-Pages can be moved around at will, and allow you to easily spread a project out across multiple pages, keeping you from cluttering a single "area" with content. A Sub-Page bears a screenshot of its contents - specifically, the area around the origin point, and will populate once you've visited the sub-page once. If you copy and paste a Sub-Page, the resulting Card will be another "entry point" into the same Sub-page.
+A Sub-Page is a Card that represents a sub-page, where you can place more Cards (including other Sub-Pages). Sub-Pages can be moved around at will, and allow you to easily spread a project out across multiple pages, keeping you from cluttering a single "area" with content. 
+
+A Sub-Page bears a screenshot of its contents - specifically, the area around the origin point, and will populate once you've visited the sub-page once. If you copy and paste a Sub-Page, the resulting Card will be another "entry point" into the same Sub-page.
+
+(It's a known issue that sub-pages don't show their contents when first loading a project.)
