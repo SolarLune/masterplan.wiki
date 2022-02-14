@@ -15,5 +15,7 @@ A modern CPU and GPU will definitely help.
 Here are some links to some related areas:
 
 [SolarLune Games / Official MasterPlan Discord](https://discord.gg/tRVf7qd)
+
 [MasterPlan Twitter](https://twitter.com/MasterPlanApp)
+
 [SolarLune's Twitter](https://twitter.com/SolarLune)
