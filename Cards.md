@@ -10,6 +10,12 @@ To edit the properties on cards in MasterPlan, you simply click or double-click 
 
 A Card's type can be edited after creation by using the (View > Edit > Set Type) menu. From here, you can select the type for any selected Cards to be changed into. You can also recolor Cards by using the (View > Edit > Set Color) menu.
 
+A single selected Card can be resized by clicking and dragging around its border. When resizing is possible, the cursor will change from an single-sided arrow to a double-sided arrow. 
+
+![Resizing](images/resize.png)
+
+You can resize multiple Cards at the same time by selecting them, holding Left Shift (by default), and then clicking and dragging.
+
 # Stacks
 
 Stacks are a central feature of MasterPlan. By placing Cards in a vertical stack, that creates a vertical stack (which will be indicated by a vertical line at the left side of the stack). If any of the Cards are complete-able (either Checkbox or Numbered Cards), they will show a number at their top-left corner, indicating their placement.
@@ -56,13 +62,15 @@ Notes represent a block of information, and simply hold text for you to comforta
 
 ## Sound
 
-A Sound Card represents a sound file from your computer. If you drag and drop a sound file onto the MasterPlan window, it will become a Sound card in your project. You can edit the path to the Sound file by clicking on the Edit Path button; after this, you can paste in the path to a file on your computer, or even a URL - if you give it a URL, MasterPlan will automatically download the sound file for playback. The file will be stored in the temporary directory of your computer, in this case. If you've copied the URL or path to a sound file, you can easily make a Card out of it by using the _External Paste_ shortcut (which is, by default, Ctrl+Shift+V).
+A Sound Card represents a sound file from your computer. If you drag and drop a sound file onto the MasterPlan window, it will become a Sound card in your project. You can edit the path to the Sound file by clicking on the Edit Path button; after this, you can paste in the path to a file on your computer, or even a URL. 
+
+If you set a Sound Card's path to a URL, MasterPlan will automatically download the sound file for playback. The file will be stored in the temporary directory of your computer, in this case. If you've copied the URL or path to a sound file, you can easily make a Card out of it by using the _External Paste_ shortcut (which is, by default, Ctrl+Shift+V).
 
 ## Image
 
 Image Cards allow you to place images within your project. The options to edit an Image appear at the top of the Image Card when it's selected - they are Load File, Edit Path, and Reset Size to 1:1, in that order. When an image is unloaded, it will look like a gray square photograph (as can be seen in the image above).
 
-Similarly to Sounds, you can drag and drop images onto MasterPlan to create an image from their contents. Similarly to Sound Cards, you can give an Image Card a URL to an image online and MasterPlan will download it for display. You can also use _External Paste_ (Ctrl+Shift+V, by default) to paste the path or URL into an Image Card easily and quickly. 
+Similarly to Sounds, you can drag and drop images onto MasterPlan to create an image from their contents. Similarly to Sound Cards, you can set an Image Card's path to a URL to an image online, and MasterPlan will download it for display. You can also use _External Paste_ (Ctrl+Shift+V, by default) to paste the path or URL into an Image Card easily and quickly. 
 
 ### Pasting Screenshots
 
