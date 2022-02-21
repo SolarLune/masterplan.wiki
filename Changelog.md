@@ -1,0 +1,144 @@
+The changelog is included with each version of MasterPlan as a text file that resides right next to the program itself. However, I think that it would also be nice to mirror that information here on the wiki as well, so I'll do that below. This wiki should be updated in line with updates sent to MasterPlan on v0.7 and v0.8.
+
+# v0.8.0-alpha4.2
+
+- RE-IMPLEMENTATION: Adding movement smoothing. Defaults to on; turning it off makes movement, zooming, and scrolling absolute, rather than smoothed.
+- QoL: Removing "colored area" around editable text labels.
+- QoL: Fix text rendering artifacts on menus. (Thanks, @ishidex2!)
+- QOL: If path names in the Open Recent menu have the same filename, more of the path will be displayed to make it unambiguous. (Thanks, @ishidex2!)
+- FIX: The completion color for custom colored Cards is now tweaked slightly for enhanced visibility.
+- FIX: MasterPlan no longer crashes when saving pages when subpages were created out of order.
+
+# v0.8.0-alpha4.1
+
+- QoL: Menus can now be anchored. By dragging them to a side or corner of the screen, they will stay there even after resizing MasterPlan's window.
+- QoL: The main menu can now be moved from the top-left corner and positioned wherever you want.
+- QoL: Either of the Find Next or Find Prev. keybindings now open the Find menu. Related to this, there is no longer a need for the keybinding to summon the Find Menu, specifically, and so it has been removed.
+- QoL: Using Find Next or Find Prev. to cycle through found Cards now highlights the text to search for, making it easier to quickly look for several cards in sequence.
+- QoL: Adding keybinding to remove all links from the currently selected Card.
+- FIX: Removing a joint in a link now properly generates an undo state.
+- FIX: Creating a joint just creates one undo state (after dropping it).
+- FIX: Some menus' buttons were largely invisible with some themes (internally, this was due to IconButtons defaulting to white). This is now resolved.
+- FIX: MP no longer crashes when presing the Clear button in the Find menu when first summoning it.
+- FIX: Find menu now properly loops through all found Cards when searching (previously, it would loop erratically, sometimes selecting the same Card twice).
+- FIX / QoL: You can now use the Find menu to search sub-pages (previously, it only searched the current page).
+- FIX: MasterPlan no longer crashes when loading projects featuring subpages that were created out of order (i.e. if you created two subpages, deleted them, created one more, and then saved the project).
+- FIX: MasterPlan no longer crashes if a card was in a stack when linking (via a line) to another card above in that stack.
+- FIX: Don't log "Deleted 0 Cards." when pressing delete without having a card selected.
+
+# v0.8.0-alpha4
+
+- IMPROVEMENT: Adding sub-pages. A sub-page is a card that allows you to access another page, thereby giving you more means of planning and organizing your project.
+- IMPROVEMENT: Adding a "Help" link to File menu. The help link takes you to a wiki, located on the Github repo for MasterPlan. The Help wiki will serve as a useful online central reference on using MasterPlan, and will be updated as MasterPlan grows.
+- IMPROVEMENT: Adding customizeable colors. Cards' colors can now be customized using the Edit > Set Color menu.
+- IMPROVEMENT: Sounds can now trigger other Cards on playback completion when placed in a vertical stack, or when connected via links.
+- IMPROVEMENT: Line arrowheads now will have a black outline if they have a white fill color (like images).
+- IMPROVEMENT: Adding buttons to shift map elements around from the palette menu.
+- IMPROVEMENT: Adding Stop All Sounds keybinding.
+- IMPROVEMENT: Shadows are no longer transparent and aren't as dark.
+- RE-IMPLEMENTATION: Reimplementing the ability to take screenshots (defaults to F11).
+- RE-IMPLEMENTATION: Reimplementing the borderless window option.
+- RE-IMPLEMENTATION: Reimplementing the option to automatically load the last opened project.
+- RE-IMPLEMENTATION: Reimplementing loading a plan from file system by double-clicking on it in Windows (I believe) or by passing in the path to the plan as the first argument when starting MasterPlan.
+- QoL: Cards and menus are now resizeable from all sides, not just the right and bottom.
+- QoL: Cards can now only be resized when selected (which makes selecting cards easier, since you no longer have to worry about accidentally resizing a card when you mean to click on it).
+- QoL: Messages that repeat are now combined (i.e. spamming Ctrl+Z becomes "Undo event triggered. x10" instead of creating 10 individual "Undo event triggered" messages).
+- QoL: Line arrowheads now use the main color, rather than the outline color (again).
+- Reeeeeeeeal quick QoL: Resizing multiple cards now requires holding the new resize cards shortcut (left-shift by default), which means moving multiple cards is easier.
+- QoL: Adding Deselect all cards shortcut (Left Ctrl + Left Shift + A).
+- CHANGE: Focus on Cards now defaults to Left Shift + F.
+- CHANGE: Removing overview devlog button (as the overview video is old).
+- CHANGE: Adding Moss, Terra Cotta, and NS-DOSS themes.
+- CHANGE: Focusing on Cards now zooms into the Card as well.
+- FIX: Sound play button now properly changes back to play when the Sound is stopped.
+- FIX: Changing fonts no longer causes maps to turn invisible.
+- FIX: MasterPlan internally refreshing textures (i.e. when resizing the window on Windows or changing fonts) no longer leaks RAM / VRAM like a son of a gun.
+- FIX: Short messages (that appear at the bottom-left) now appear long enough and are timed properly.
+- FIX: The keybinding to unlock the aspect ratio when scaling an image now properly works when holding the key.
+- FIX: The Menu close button no longer is always white, but rather changes color according to the theme.
+- FIX: Maps no longer internally each create their own palette menu (whoops). They share one menu now, of course, thereby lowering memory usage.
+- FIX: Undoing now works correctly when loading projects.
+- FIX: You can no longer open the context menu (right click) while a fullscreen prompt is open.
+- FIX: You can now undo and redo while editing text or with the context menu open.
+- FIX: Themes refresh every second when the Visual Settings menu is open.
+- FIX: Loading projects should no longer set the project's modified status.
+- FIX: Pasting cards from the context menu pastes them from where the menu opens, rather than from where you click on the "Paste Cards" menu.
+- FIX: Numbering is no longer broken, displaying a variety of 0's, for when a card is underneath a non-numberable card (like a Note).
+- FIX: Non-numberable cards (like Notes) placed between a parent and its numberable children no longer break dependency in a stack.
+- FIX: Projects should no longer save links between cards incorrectly. Again. Internally, this was because it was previously possible to create cards that shared IDs, thereby making them link incorrectly when the project is loaded. This should fix the issue. (Although you will need to re-create the previously broken links and resave your project. Sorry!)
+
+# v0.8.0-alpha3
+
+- Double-click settings (save previous task type, double-click to create a card) have been combined into a single dropdown.
+- Adding option to search for keybindings.
+- Rewording some shortcuts.
+- Adding confirmation on quit, new project, or load project.
+- RE-IMPLEMENTATION: Saving includes the camera location and zoom.
+- RE-IMPLEMENTATION: Adding project name and "MODIFIED" status to titlebar. The modified status is set when something in the project changes that necessitates the creation of an undo state.
+- RE-IMPLEMENTATION: Adding Load Recent... menu.
+- FIX: Links between cards that are directly next to each other no longer glitch out and point to the top-left infinitely.
+- FIX: Text on cards no longer looks like crap on edges for some characters (this was due to clearing the renderer result buffer using transparent black instead of transparent white).
+- FIX: Switching from one content type to another no longer deselects the current tool for Maps.
+- FIX: You can no longer undo the loading of a project.
+- FIX: Lines that have no color (like from images) now have black outlines.
+- FIX: You can now more easily click on line endings or nodes that are on top of Cards.
+- CHANGE: Line arrows are now colored instead of white.
+- FIX: You no longer accidentally click on something in the background by clicking on a button in a menu that then closes.
+
+# v0.8.0-alpha2
+
+Note: The saving and loading system for lines have been reworked, and so you will need to recreate any lines between Cards on your projects after loading in alpha 2. Apologies!
+
+- Adding ability to create joints in links between Cards.
+  To create joints, click on the circle at the center of a link. To delete a joint, double-click on one. You can move all joints in a link by simply moving both cards at the ends of the link.
+- Lines have been visually simplified; they no longer have "dots" traveling from start to end, but are rather simply lines that have arrows that point to the ending Card.
+- You can now indicate dependency with links between Cards.
+  For example, you can link a Checkbox to a Numbered Card to indicate that the Checkbox will be completed when the Numbered Card is completed.
+- Adding ability to resize menus and Cards from bottom and right, in addition to just the bottom-right corner.
+- Adjusting area around Cards for resizing. Previously it wrapped around the Card's right and bottom completely; now, it leaves a small gap at the left and top edge, allowing for the resize border of a neighboring card to be easily reachable. Conclusion: It's now easier to consistently resize cards that are in a stack, despite the area being smaller overall.
+- Adding option to reverse panning in the Input menu.
+- Re-implementation: Whatever card you previously created will be what is created when double-clicking.
+- Adding setting to turn this off - if off, double-clicking will always create a Checkbox card.
+- It's now possible to resize multiple cards by simply selecting multiple cards and then resizing one of them. The others will copy the one you're resizing.
+- The line underneath text (editable text, specifically) now draws underneath the first line of text. By entering a newline, you can create a "title" that sits on the line.
+- Selecting Cards by any means will raise them now, not only by directly clicking on them.
+- Messages now take longer to display in proportion to their length, making them easier to read.
+- RE-IMPLEMENTATION: You can now use a custom font for use in MasterPlan by specifying a .ttf or .otf file.
+  Note that doing this rebuilds the font glyphs used for displaying text, and so text may not display correctly until restarting MasterPlan. 
+  This is planned to be improved, though it's not a pressing issue.
+- RE-IMPLEMENTATION: Checkboxes are now able to serve as parent Tasks / Cards by having them at the head of a stack. 
+  An indicator of its childrens' completion will appear at the right-hand side, and the icon for the parent Card will change to a set of squares. 
+  All children and grand-children are included in the count.
+- RE-IMPLEMENTATION: You can now properly paste todo lists in as plain text and paste them into MasterPlan as Cards. 
+  For Checkbox Cards, use [ ] at the beginning of the list. 
+  For Numbered Cards, use the same format, but with numbers inside ( like [13/209] ).
+- CHANGE: Reworking the Checkbox icon for the umpteenth time.
+- CHANGE: Resizing rectangle size is now 16 pixels large; it was previously 32 pixels large.
+- CHANGE: Linking cards now uses the color white as opposed to the menu color if the linking card has no color (like images).
+- CHANGE: Lines are now a smidge thicker.
+- FIX: Panning has been fixed. Previously, it was both way too sensitive or not sensitive enough depending on how slowly or quickly you moved the mouse.
+- FIX: Lines anchor to Cards more naturally.
+- FIX: Lines are now copied properly when copying Cards.
+- FIX: Lines between Cards should be tied together properly now.
+- FIX: The Numbered Card's text is now properly centered.
+- FIX: Undoing and redoing handles card link creation or deletion properly.
+- FIX: Pasting a Card with a filled background bar (like a Numbered card or a parented Checkbox card) no longer has the bar start at an infinite length.
+- FIX: Cards no longer draw their number even if they're deleted.
+- FIX: Targa (.tga) image files are now properly loaded and displayed.
+- FIX: MasterPlan no longer crashes when loading JPEG files on Windows - this was due to a missing DLL file (libjpeg-9.dll).
+- FIX: MasterPlan should no longer crash when loading TIFF files on Windows - if it was happening, it was probably due to a missing DLL file (libtiff-9.dll).
+- FIX: Timers should trigger properly now.
+- FIX: Timer mode, trigger mode, and maximum time are now properly saved.
+
+# v0.8.0-alpha1.2
+
+- Replacing Quicksand with NotoSans font for clarity / increased character count (so now extended latin characters like "αβχδεφγηιγη" can be used).
+- Time estimation now takes into account maximum number of steps in Numbered tasks (i.e. more steps = a longer task, with each step taking the amount of time in the time estimation panel).
+- FIX: Textures becoming invisible when resizing the window on Windows. This happens specifically when changing / resetting the SDL context.
+- FIX: Panning is now consistent regardless of zoom.
+
+# v0.8.0-alpha1
+
+This was the first v0.8.0 release; not a lot of textual information was recorded for this changelog because this marks a point where MasterPlan was rewritten, largely from the ground up, using an entirely different graphics and input library. That being the case, there are many, many changes, internally, externally, and visually, between the two versions (v0.7 and v0.8) of MasterPlan.
+
+The broadstrokes can be seen in this video: https://youtu.be/43sotReXnGA
