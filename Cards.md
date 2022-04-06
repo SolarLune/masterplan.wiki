@@ -6,7 +6,7 @@ Cards can be moved freely around the project by left clicking on them and draggi
 
 To create a Card in MasterPlan, you can do so by clicking on the card type from the Create menu (which is able to be closed and opened at will from the View menu at the top-left corner of the screen). You can also press the key shortcut to create a Card of the desired type.
 
-To edit the properties on cards in MasterPlan, you simply click or double-click directly on the elements of the Card that you'd like to edit. Double-clicking on editable text will allow you to edit it, while clicking on buttons will allow you to press them or activate options. Some buttons appear around Cards and are only visible when selecting them - the Map Card's editing options fall into this category.
+To edit the properties on cards in MasterPlan, you simply click or double-click directly on the elements of the Card that you'd like to edit. Double-clicking on editable text will allow you to edit it, while clicking on buttons will allow you to press them or activate options. Some buttons appear around Cards and are only visible when selecting them for maximum visibility when not editing their options - the Map and Image Cards fall into this category.
 
 A Card's type can be edited after creation by using the (View > Edit > Set Type) menu. From here, you can select the type for any selected Cards to be changed into. You can also recolor Cards by using the (View > Edit > Set Color) menu.
 
@@ -32,11 +32,13 @@ If you indent a Card (move a Card to the right in relation to the Card above it)
 
 _Indenting Cards underneath the "Create a Game" card._
 
-# Linking
+# Connections
 
-![Linking](images/linked.png)
+![Connecting via arrows](images/connected.png)
 
-Cards can be linked by using the Link tool (Z, by default). Hold the Link key, then drag from one Card to another to link them together. An arrow will point from the Card you initially clicked on (the start) and point to the Card you released the link tool over (the end). 
+Cards can be connected via arrows by using the Link tool (Z, by default). These connections serve a logical, as well as a technical purpose. 
+
+Hold the Link key, then drag from one Card to another to link them together. An arrow will point from the Card you initially clicked on (the start) and point to the Card you released the link tool over (the end). 
 
 You can create bends in the link between Cards by clicking and dragging on the circular node in the center of the link between Cards. You can delete a previously-placed node by double-clicking on it. To move all of the Nodes in a link, simply move both Cards.
 
@@ -134,6 +136,22 @@ Finally, the Rotate buttons allow you to rotate the Map 90 degrees around in eit
 
 A Sub-Page is a Card that represents a sub-page, where you can place more Cards (including other Sub-Pages). Sub-Pages can be moved around at will, and allow you to easily spread a project out across multiple pages, keeping you from cluttering a single "area" with content. 
 
-A Sub-Page bears a screenshot of its contents - specifically, the area around the origin point, and will populate once you've visited the sub-page once. If you copy and paste a Sub-Page, the resulting Card will be another "entry point" into the same Sub-page.
+A Sub-Page bears a screenshot of its contents - specifically, the area around the origin point, and will populate once you've visited the sub-page once. If you copy and paste a Sub-Page, the resulting Card will be a duplicate sub-page with the same title, but no contents. To point to or enter a sub-page from elsewhere, use Link Cards (as described below).
 
-(It's a known issue that sub-pages don't show their contents when first loading a project.)
+(As an aside, it's a known issue that sub-pages don't show their contents when first loading a project.)
+
+## Links
+
+![Link Types](images/links.png)
+
+A **Link Card** is a Card that links to another Card or file on your computer. After creating and titling the card, you can set the options using the buttons on the Card. In addition, there are two different Modes for use with the Link Card - Card mode and Program mode.
+
+In **Card Mode**, the Link Card will point to a Card that you select. This card can be on the current page, or on a different sub-page. To select the card to link to, click on "Link". The cursor will change to an eyedropper, indicating that MasterPlan is ready to see which Card that you select to link to. After navigating to and clicking on the card that you wish to link to, the link will be formed. If you want to cancel the linking process, you can right click or press the Escape key. When the Link Card is pointing to a valid Card, a checkmark will appear at the bottom-left of the Card, and the Card will change color to be slightly brighter.
+
+Pressing Jump (or pressing Enter, by default) will jump to the linked Card. This allows you to establish shortcuts to hop around your plan more easily.
+
+![Editing Path](images/links-path.png)
+
+In **File Mode**, you can use the Link Card to point to a file or program on your computer to run it right from MasterPlan. In this mode, the options present on the Card itself change. "Link" now becomes "Browse" - pressing this option will open a file browser to browse for a file or program on your computer to open or run (by pressing the Run button or the Enter key). You can also press the "Edit Path" button (the button between "Browse and Run") to manually edit the path and point to a specific program or file, as well as type in any arguments you need to pass when running the program. 
+
+When linking to files in **File Mode**, MasterPlan will open the file using whatever the default program is for that file type on your operating system.

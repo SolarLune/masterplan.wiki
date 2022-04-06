@@ -16,5 +16,7 @@ You can pan around by using the middle-mouse button and dragging the mouse to sc
 
 Pressing Backspace will return the camera to the origin point (where the horizontal and vertical crosshairs are).
 
-Of course, these shortcuts can all be changed as necessary from the Settings menu.
+Pressing the arrow keys will allow you to focus on a Card directly to the left, right, top, or bottom compared to the currently selected Card. The Tab and Shift+Tab keys can also be used to cycle through the cards, going from the top-left to the bottom-right.
+
+Of course, these shortcuts can all be changed as desired from the Settings menu.
 
