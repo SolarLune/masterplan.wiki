@@ -7,15 +7,21 @@ Note that these features may not all make it in, or this list may change with ti
 - Table Cards
 - Whiteboard Cards
 - Deadlines (and calendars?)
-- Group / Box Cards (cards that enclose / group Cards together visually and logically) - these might also allow you to easily move groups of cards, as well as collapse groups into a single line)
 - v0.7 project loading functionality
 
 # By 1.0 (i.e. these features individually may come earlier)
 
+- Group / Box Cards (cards that enclose / group Cards together visually and logically) - these might also allow you to easily move groups of cards, as well as collapse groups into a single line)
 - Shapes (either drawing or setting shapes for cards)
 - GUI scaling
-- Multi-user / Multiplayer usage (multiple users editing and viewing a map at the same time).
+- Multi-user / Multiplayer usage (multiple users editing and viewing a project at the same time).
     - As MasterPlan is primarily an offline tool, this will likely take the form of a user connecting to another (the host), MasterPlan cloning the project to the user's computer, and then mirroring any changes across all connected users' clients. Note that this may be as few as 2 users, or more. 
     
     - The upside of this approach is that when finished, the project will be stored on each user's hard drive as a normal project, keeping inline with MasterPlan's core original philosophy.
 - UI / text translation
+
+# Someday, maybe?
+
+- Mini-map
+- Calculator Card
+- The ability to make custom Cards and share them (this would have to be done with some kind of scripting layer that runs on top of MasterPlan and has functions to do things, I guess?)
