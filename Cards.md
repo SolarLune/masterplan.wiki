@@ -6,11 +6,13 @@ Cards can be moved freely around the project by left clicking on them and draggi
 
 To create a Card in MasterPlan, you can do so by clicking on the card type from the Create menu (which is able to be closed and opened at will from the View menu at the top-left corner of the screen). You can also press the key shortcut to create a Card of the desired type.
 
-To edit the properties on cards in MasterPlan, you simply click or double-click directly on the elements of the Card that you'd like to edit. Double-clicking on editable text will allow you to edit it, while clicking on buttons will allow you to press them or activate options. Some buttons appear around Cards and are only visible when selecting them for maximum visibility when not editing their options - the Map and Image Cards fall into this category.
+To edit the properties on cards in MasterPlan, you simply click or double-click directly on the elements of the Card that you'd like to edit. For example, double-clicking on editable text will allow you to edit it, while clicking on buttons will allow you to press them or activate options. Editable text will visually invert when you hover over it, and it will have an underline to indicate it can be changed. 
+
+Some buttons only appear around the perimter of selected Cards - the Map and Image Cards fall into this category.
 
 A Card's type can be edited after creation by using the (View > Edit > Set Type) menu. From here, you can select the type for any selected Cards to be changed into. You can also recolor Cards by using the (View > Edit > Set Color) menu.
 
-A single selected Card can be resized by clicking and dragging around its border. When resizing is possible, the cursor will change from an single-sided arrow to a double-sided arrow. 
+A single selected Card can be resized by clicking and dragging around its border. When resizing is possible, the cursor will change from an single-headed selection arrow to a double-sided arrow. 
 
 ![Resizing](images/resize.png)
 
@@ -18,13 +20,13 @@ You can resize multiple Cards at the same time by selecting them, holding Left S
 
 # Stacks
 
-Stacks are a central feature of MasterPlan. By placing Cards in a vertical stack, that creates a vertical stack (which will be indicated by a vertical line at the left side of the stack). If any of the Cards are complete-able (either Checkbox or Numbered Cards), they will show a number at their top-left corner, indicating their placement.
+Stacks are a central feature of MasterPlan. By placing Cards in a vertical column, you create a stack (which will be indicated by a vertical line at the left side of the stack). If any of the Cards are completeable (either Checkbox or Numbered Cards), they will show a number at their top-left corner, indicating their placement.
 
 ![Vertical stack](images/MP_list.gif)
 
 _Moving a Card into and out of a Stack_
 
-Cards that are not complete-able can also belong to the Stack, allowing you to use Cards as useful indicators for other, complete-able Cards in the Stack.
+Cards that are not complete-able can also belong to the Stack, allowing you to use them as indicators and bridges for other, complete-able Cards.
 
 If you indent a Card (move a Card to the right in relation to the Card above it), it will create a **hierarchical list**, such that the Card above (the parent) depends on the indented Card below (the child), assuming that the parent is a Checkbox Card. This hierarchy will be shown by means of a number at the top-right corner of the parent Card, indicating how many of its children are complete out of the total.
 
@@ -32,18 +34,40 @@ If you indent a Card (move a Card to the right in relation to the Card above it)
 
 _Indenting Cards underneath the "Create a Game" card._
 
+You can also freely move Cards using keyboard shortcuts - by default, this can be done by simply holding Left Control key and using the arrow keys. If you move a Card into another one, they will attempt to swap locations. You can also select Cards in cardinal directions relative to a selected Card by using the arrow keys alone. The Tab and Shift Tab keys are used to cycle through all Cards on the current page.
+
 # Connections
 
 ![Connecting via arrows](images/connected.png)
 
-Cards can be connected via arrows by using the Link tool (Z, by default). These connections serve a logical, as well as a technical purpose. 
+Cards can be connected via arrows by using the Connect tool (Z, by default). These connections serve visual and technical purposes. These arrows show relationships between two or more Cards, but also allow Cards to be dependant on each other for completion (where one Checkbox card depends on one or more other, distant cards to be considered complete, for example). Links from Timers to other Cards allow them to trigger those other Cards when the Timers elapse.
 
-Hold the Link key, then drag from one Card to another to link them together. An arrow will point from the Card you initially clicked on (the start) and point to the Card you released the link tool over (the end). 
+To form a Connection, hold the Connect key, then drag from one Card to another. An arrow will point from the Card you initially clicked on (the start) to the Card you released the mouse button over (the end).  To remove a Link, simply redraw the original link. You can also use the Disconnect All Links shortcut (defaulting to Left Shift + Z) to remove all active connections heading to or from the selected Cards.
 
 You can create bends in the link between Cards by clicking and dragging on the circular node in the center of the link between Cards. You can delete a previously-placed node by double-clicking on it. To move all of the Nodes in a link, simply move both Cards.
 
 When a Checkbox is linked to another complete-able Card (like a Checkbox or Numbered Card) in the above manner, it will change to show its dependency. In the above example, the "First" checkbox is dependent on the completion of its linked child, the "Second" checkbox. Because of this, the "First" Checkbox has a "multi-task" icon (the stacked squares) instead of the checkbox button, and has a numbered completion indicator (the 0/1 at the top-right corner).
 
+# Deadlines
+
+![Deadlines](images/DeadlinesCards.png)
+
+
+Deadlines are a means to impose time limits on your project. Each completable Card (i.e. Numbered or Checkbox Cards) can have one deadline. 
+
+If a deadline is active, it will appear at the left-hand side of the card, flashing when the deadline is up (either due today, or overdue). The text on the deadline itself will also let you know when the deadline is due. You can customize how the deadline text displays in the project settings, either setting it to read the number of days left ("Due in 15 days"), the due date ("Due on 06-24-22"), or just an icon.
+
+___
+
+To set the deadline, you can do so from the Set Deadline option in the Edit menu.
+
+![Set Deadline Menu](images/DeadlinesCalendar.png)
+
+In the Set Deadline menu, you have a calendar indicating the current month. You can advance or roll back the month and year using the corresponding spinners. The reset button returns the calendar to the current month.
+
+The current date in the month will have a darker or lighter background, according to the applied theme - in the above screenshot, it's the 24th. Any selected Cards will display their deadline on the calendar using a small diamond at the top-left corner - in the above screenshot, a card has a deadline on June 27th.
+
+To set the deadline, select one or more cards, select a date, and then click on "Set Deadline". Clicking on "Clear Deadline" will clear the deadline from the Card.
 
 # Card Types
 

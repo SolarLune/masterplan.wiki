@@ -1,6 +1,8 @@
+![Overview](images/overview.png)
+
 Welcome to the MasterPlan wiki!
 
-This Wiki will serve as a central location to write about MasterPlan v0.8, and explain through text how to use the program.
+This Wiki will serve as a central help center on MasterPlan. I hope you enjoy using it as much as I enjoyed making it!
 
 # Requirements
 
