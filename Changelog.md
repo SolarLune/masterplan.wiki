@@ -17,6 +17,7 @@ The changelog is included with each version of MasterPlan as a text file that re
 - QoL: Adding ability to color card contents, just like card backgrounds can be colored.
 - QoL: Adding settings to change audio playback buffer size and audio sample-rate. These settings can be useful if the default audio playback settings don't allow you to play audio back, or if sounds sound bad when played back. Note that changing these settings take effect only after restarting MasterPlan.
 - QoL: Adding broken image icon for images that have invalid filepaths.
+- QoL: Mouse wheel scrolling is now more sensitive and tied to the Mouse Wheel Sensitivity Input setting.
 - OPTIMIZATION: Cards won't draw the card or shadow if they're not at least partially onscreen.
 - FIX: Saving screenshots to a project now properly loads them back.
 - FIX: When editing a map, holding the color pick key now will pick a color only if a tool is selected, making it easier to deselect cards if that is the same key (which it is by default - Left Alt).
