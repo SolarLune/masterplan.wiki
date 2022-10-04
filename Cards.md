@@ -50,24 +50,7 @@ When a Checkbox is linked to another complete-able Card (like a Checkbox or Numb
 
 # Deadlines
 
-![Deadlines](images/DeadlinesCards.png)
-
-
-Deadlines are a means to impose time limits on your project. Each completable Card (i.e. Numbered or Checkbox Cards) can have one deadline. 
-
-If a deadline is active, it will appear at the left-hand side of the card, flashing when the deadline is up (either due today, or overdue). The text on the deadline itself will also let you know when the deadline is due. You can customize how the deadline text displays in the project settings, either setting it to read the number of days left ("Due in 15 days"), the due date ("Due on 06-24-22"), or just an icon.
-
-___
-
-To set the deadline, you can do so from the Set Deadline option in the Edit menu.
-
-![Set Deadline Menu](images/DeadlinesCalendar.png)
-
-In the Set Deadline menu, you have a calendar indicating the current month. You can advance or roll back the month and year using the corresponding spinners. The reset button returns the calendar to the current month.
-
-The current date in the month will have a darker or lighter background, according to the applied theme - in the above screenshot, it's the 24th. Any selected Cards will display their deadline on the calendar using a small diamond at the top-left corner - in the above screenshot, a card has a deadline on June 27th.
-
-To set the deadline, select one or more cards, select a date, and then click on "Set Deadline". Clicking on "Clear Deadline" will clear the deadline from the Card.
+For more information about Deadlines, head over to [the Deadlines section](Deadlines.md).
 
 # Card Types
 

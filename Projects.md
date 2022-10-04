@@ -46,16 +46,7 @@ You can click the arrow next to the page titles to collapse their entries, as we
 
 ### Deadlines View
 
-![Deadlines View](images/DeadlinesView.png)
-
-The Deadlines view allows you to see any active deadlines in the project. Clicking on the name of a deadline will take you to that deadline - you can also hold the "Add to Selection" key (left shift, by default), to select multiple deadlined cards at the same time. All deadlines listed are in order of severity / due date. The icon indicates general severity:
-
-![Green Icon](images/Deadline_due.png) : The green icon indicates the deadline is due, but is some time off (at least one day away).
-![Yellow Icon](images/Deadline_today.png) : The yellow icon indicates that the deadline is due today.
-![Red Icon](images/Deadline_overdue.png) : The red icon indicates the deadline is overdue.
-![Blue Icon](images/Deadline_done.png) : The blue icon (only visible in the Deadlines view) indicates  the task has been completed.
-
-These icons are also visible on the cards themselves when a deadline is applied.
+For more information on the Deadlines view, see the [Deadlines](Deadlines.md) section.
 
 #### Orphan Pages
 
