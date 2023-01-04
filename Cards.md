@@ -14,6 +14,8 @@ A Card's type can be edited after creation by using the (View > Edit > Set Type)
 
 A single selected Card can be resized by clicking and dragging around its border. When resizing is possible, the cursor will change from an single-headed selection arrow to a double-sided arrow. 
 
+Multiple cards can be edited at a single time by holding the "Add to Selection / Multiple Modifier" key, left-shift (by default). When you have the left-shift key held, any operation you perform (like checking a checkbox) or initiate (like editing text) on a card's contents will be applied as applicable on all other selected cards as well.
+
 ![Resizing](images/resize.png)
 
 You can resize multiple Cards at the same time by selecting them, holding Left Shift (by default), and then clicking and dragging.
@@ -151,14 +153,32 @@ A Sub-Page bears a screenshot of its contents - specifically, the area around th
 
 ![Link Types](images/links.png)
 
-A **Link Card** is a Card that links to another Card or file on your computer. After creating and titling the card, you can set the options using the buttons on the Card. In addition, there are two different Modes for use with the Link Card - Card mode and Program mode.
+A **Link Card** is a Card that links to something - either another Card in MasterPlan, or a file on your computer. The Link Mode indicator on the Card indicates what mode the Card is in.
+
+### Card Mode
 
 In **Card Mode**, the Link Card will point to a Card that you select. This card can be on the current page, or on a different sub-page. To select the card to link to, click on "Link". The cursor will change to an eyedropper, indicating that MasterPlan is ready to see which Card that you select to link to. After navigating to and clicking on the card that you wish to link to, the link will be formed. If you want to cancel the linking process, you can right click or press the Escape key. When the Link Card is pointing to a valid Card, a checkmark will appear at the bottom-left of the Card, and the Card will change color to be slightly brighter.
 
-Pressing Jump (or pressing Enter, by default) will jump to the linked Card. This allows you to establish shortcuts to hop around your plan more easily.
+Pressing Jump (or pressing Enter, by default) will jump to the linked Card. This allows you to establish shortcuts to hop around your plan more easily (in addiiton to using the Hierarchy menu).
 
 ![Editing Path](images/links-path.png)
 
+### File Mode
+
 In **File Mode**, you can use the Link Card to point to a file or program on your computer to run it right from MasterPlan. In this mode, the options present on the Card itself change. "Link" now becomes "Browse" - pressing this option will open a file browser to browse for a file or program on your computer to open or run (by pressing the Run button or the Enter key). You can also press the "Edit Path" button (the button between "Browse and Run") to manually edit the path and point to a specific program or file, as well as type in any arguments you need to pass when running the program. 
 
-When linking to files in **File Mode**, MasterPlan will open the file using whatever the default program is for that file type on your operating system.
+When linking to _files_ instead of programs, MasterPlan will open the file using whatever the default program is for that file type on your operating system.
+
+## Tables
+
+![Tables](images/tables.png)
+
+A **Table** is a Card that visualizes a series of tasks or properties in one compact block. By default, a Table is set to visualize its properties as checkboxes (visible on the left-hand table in the screenshot above), but a Table can also be set to visualize as grades (S, A, B, C, D, E, and F), or numbers (0 through 10). To change how a Table is displayed, press the property button at the bottom of the table when it's selected and you'll be able to change the table's display mode from the menu that appears.
+
+To edit the value for a Table, just left click on the cell at an intersection of the Table. Right-clicking will cycle through the possibilities in the opposite direction. For a checkbox, the possible options are an empty cell, a filled cell (indicating the task is complete for that intersection of the column and row), and an X, indicating the task doesn't need to be done. 
+
+The total amount of slots completed for a column or row will fill the background of that column or row header text, showing how that category is.
+
+An example illustrating the need for these options would be if you were making animations for characters in a game, and using a Table to keep track of which animations were complete or not. Not every character may need every animation - For example, shopkeepers may not need animations to move or attack, while enemies may not need animations to greet or talk with the player. This being the case, you can put X marks for those unneeded animations. (As an aside, each individual slot in a checkbox table adds time into the time tracking system.)
+
+Tables being visualized as grades and numbers are useful when grading elements on a scale, like stats for characters in an RPG.
