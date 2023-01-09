@@ -1,5 +1,10 @@
 The changelog is included with each version of MasterPlan as a text file that resides right next to the program itself. However, I think that it would also be nice to mirror that information here on the wiki as well, so I'll do that below. This wiki should be updated in line with updates sent to MasterPlan on v0.7 and v0.8.
 
+# v0.8.0-alpha.8.1
+
+- FIX: Menus no longer disappear when the window is minimized on Windows.
+- FIX: Swapping rows and columns in Tables didn't work properly previously.
+
 # v0.8.0-alpha.8
 
 - RE-IMPLEMENTATION: Adding tables back in.
