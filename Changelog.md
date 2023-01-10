@@ -2,8 +2,11 @@ The changelog is included with each version of MasterPlan as a text file that re
 
 # v0.8.0-alpha.8.1
 
-- FIX: Menus no longer disappear when the window is minimized on Windows.
-- FIX: Swapping rows and columns in Tables didn't work properly previously.
+- QoL: Adding more audio playback buffer size options.
+- QoL: Dropped files onto MasterPlan create cards in the center of the window.
+- FIX: Menus no longer disappear when the MasterPlan window is minimized on Windows.
+- FIX: Swapping rows and columns in Tables now works properly (previously, swapping rows and columns had pressing a cell correspond to the transposed cell in the table).
+- FIX: Tooltip bounds are sized properly now.
 
 # v0.8.0-alpha.8
 
